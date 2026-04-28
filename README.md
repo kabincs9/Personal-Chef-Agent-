@@ -67,7 +67,7 @@ Course: Foundation: Introduction to LangChain - Python
 Certificate ID: eht4iamrjm
 
 Quick Start
-Bashgit clone https://github.com/kabincs9/personal-chef-agent.git
+Bashgit clone https://github.com/kabincs9/Personal-Chef-Agent-.git
 cd personal-chef-agent
 
 # Using uv (recommended)
